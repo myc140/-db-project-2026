@@ -16,8 +16,8 @@ from curriculum_db.paths import GENERATED_REPORT_DIR, PROJECT_ROOT, REPORT_DIR
 
 TITLE = "培养方案数据库系统"
 SUBTITLE = "西南财经大学计算机与人工智能学院 | 题目三"
-AUTHOR = os.environ.get("PROJECT_AUTHOR", "待填写")
-STUDENT_ID = os.environ.get("PROJECT_STUDENT_ID", "待填写")
+AUTHOR = os.environ.get("PROJECT_AUTHOR", "莫宇晨")
+STUDENT_ID = os.environ.get("PROJECT_STUDENT_ID", "42411072")
 
 BLACK = RGBColor(17, 17, 17)
 RED = RGBColor(227, 59, 47)
