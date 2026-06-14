@@ -1,16 +1,7 @@
-# Compiled class file
+# Java / generic build artifacts from the GitHub initial template
 *.class
-
-# Log file
 *.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
 .mtj.tmp/
-
-# Package Files #
 *.jar
 *.war
 *.nar
@@ -18,7 +9,25 @@
 *.zip
 *.tar.gz
 *.rar
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Python project artifacts
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+**/*.egg-info/
+
+# Generated database and large reproducible raw downloads
+data/processed/*.sqlite
+data/processed/*.db
+data/raw/sufe/sufe_undergraduate_plans.pdf
+data/raw/swufe/swufe_2025_plans.zip
+data/raw/swufe/swufe_2025_principles.pdf
+data/raw/swufe/unzipped/
+
+# Office temporary files
+~$*.pptx
+~$*.docx
